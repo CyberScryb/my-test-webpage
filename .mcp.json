@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "claude-mem-search": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/root/.claude/plugins/marketplaces/thedotmack/plugin/scripts/mcp-server.cjs"]
+    }
+  }
+}
