@@ -1,0 +1,7 @@
+# Virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# uv lock files are kept, but caches are not
+.uv/
